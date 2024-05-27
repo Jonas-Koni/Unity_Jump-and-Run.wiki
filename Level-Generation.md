@@ -23,17 +23,20 @@ $a(-\frac{1}{2})^{2n+1} = -1$ \
 $a = 2^{2n + 1}$ \
 $p(x) = (2^{2n + 1})(x-\frac{1}{2})^{2n+1}$
 
-<img width="300" height="300" src="https://github.com/Jonas-Koni/Unity_Jump-and-Run/assets/77193406/6f0267cb-7400-4baa-9efc-6e5f460571f8">
+<img width="300" height="300" src="https://github.com/Jonas-Koni/Unity_Jump-and-Run/assets/77193406/f0b2a24d-04e4-4f9d-8532-bcd081f70f0f">
 
 ### move $p(x)$ up by $1$
 $p(x) = (2^{2n + 1})(x-\frac{1}{2})^{2n+1} + 1$
 
-<img width="300" height="300" src="https://github.com/Jonas-Koni/Unity_Jump-and-Run/assets/77193406/02da719c-9384-40b1-8d26-d7a7ec3db4fe">
+<img width="300" height="300" src="https://github.com/Jonas-Koni/Unity_Jump-and-Run/assets/77193406/daf66ad0-e4d7-4680-9d60-46f11ea694b5">
+
+
 
 ### scale $p(x)$ by factor $\frac{1}{2}$
 $p(x) = \frac{1}{2} \times (2^{2n+1} \times (x-\frac{1}{2})^{2n+1}+1)$ \
 $p(x) = 2^{-1} \times (2^{2n+1} \times (x-\frac{1}{2})^{2n+1}+1)$ \
 $p(x) = 2^{2n}\times(x-\frac{1}{2})^{2n+1} + \frac{1}{2}$ 
 
-<img align="left" width="300" height="300" src="https://github.com/Jonas-Koni/Unity_Jump-and-Run/assets/77193406/57bd8828-1882-4a88-83ce-e6da5a5ec9a4"> 
+<img align="left" width="300" height="300" src="https://github.com/Jonas-Koni/Unity_Jump-and-Run/assets/77193406/00c026d6-6212-432e-9036-7864bcea5141"> 
+
 
