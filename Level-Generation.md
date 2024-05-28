@@ -16,6 +16,5 @@ This is the function $f(x) = (x-\frac{1}{2})^{3}$. Note, that the values at $x =
 | :--- | :--- | :--- |
 | $f(x) = a(x-\frac{1}{2})^{2n+1}$ <br> $f(0) = -1$ <br> $a(-\frac{1}{2})^{2n+1} = -1$ <br> $a = 2^{2n + 1}$ <br> $f(x) = (2^{2n + 1})(x-\frac{1} {2})^{2n+1}$ | $f(x) = (2^{2n + 1})(x-\frac{1}{2})^{2n+1} + 1$ | $f(x) = \frac{1}{2} \times (2^{2n+1} \times (x-\frac{1}{2})^{2n+1}+1)$ <br> $f(x) = 2^{-1} \times (2^{2n+1} \times (x-\frac{1}{2})^{2n+1}+1)$ <br> $f(x) = 2^{2n}\times(x-\frac{1}{2})^{2n+1} + \frac{1}{2}$ |
 | <img width="300" height="300" src="https://github.com/Jonas-Koni/Unity_Jump-and-Run/assets/77193406/f0b2a24d-04e4-4f9d-8532-bcd081f70f0f"> | <img width="300" height="300" src="https://github.com/Jonas-Koni/Unity_Jump-and-Run/assets/77193406/daf66ad0-e4d7-4680-9d60-46f11ea694b5"> | <img width="300" height="300" src="https://github.com/Jonas-Koni/Unity_Jump-and-Run/assets/77193406/00c026d6-6212-432e-9036-7864bcea5141">  |
-
-
+|🔵: $f(x) = (x-\frac{1}{2})^{3}$ <br> 🔴: $f(x) = 2^{3}\times(x-\frac{1}{2})^{3}$ |🔵: $f(x) = 2^{3}\times(x-\frac{1}{2})^{3}$ <br> 🔴: $f(x) = 2^{3}\times(x-\frac{1}{2})^{3} + 1$ | 🔵: $f(x) = 2^{3}\times(x-\frac{1}{2})^{3} + 1$ <br> 🔴: $f(x) = 2^{2}\times(x-\frac{1}{2})^{3} + \frac{1}{2}$ |
 
