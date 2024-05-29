@@ -1,0 +1,1 @@
+Plains is the start level. It does not reflect any school related subject, but serves as an intermediate level. One level consists of multiple platforms, where each of them contains an instance of a grass and a dirt game object.
